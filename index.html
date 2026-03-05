@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Grok Pulse • AI Interaction Lab</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Grok Pulse</div>
+      <div class="tagline">Tiny AI Interaction Experiment</div>
+    </header>
+
+    <main>
+      <div class="card ai-card">
+        <h1>Ask Grok Anything</h1>
+        <p class="subtitle">Type a question and watch the AI "think" in real time</p>
+
+        <div class="input-group">
+          <input
+            type="text"
+            id="question"
+            placeholder="Ask me something futuristic..."
+            autocomplete="off"
+          >
+          <button id="askBtn">→ Ask</button>
+        </div>
+
+        <div class="response-area" id="response">
+          <div class="thinking" id="thinking">Waiting for your question...</div>
+          <div class="answer hidden" id="answer"></div>
+        </div>
+      </div>
+
+      <div class="fun-fact">
+        <span>Did you know?</span> The first AI chatbot was created in 1966 and called ELIZA.
+      </div>
+    </main>
+
+    <footer>
+      <p>Made with curiosity • <span id="year"></span></p>
+    </footer>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
